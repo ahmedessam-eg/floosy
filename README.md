@@ -4,7 +4,7 @@
 
 تطبيق مصاريف شخصي بسيط، عربي من الأول، وشغال من غير إنترنت ومن غير حساب.
 
-عملته بنفسي — أنا محاسب، مش مبرمج — عشان محتاج أعرف فلوسي راحت فين قبل ما الشهر يخلص.
+عملته بنفسي، أنا محاسب مش مبرمج، عشان محتاج أعرف فلوسي راحت فين قبل ما الشهر يخلص.
 
 </div>
 
@@ -22,8 +22,8 @@
 
 | | | |
 |---|---|---|
-| <img src="screenshots/01-home.png" width="220"><br>**الرئيسية** — فاضل من مرتب الشهر، مصروف النهاردة، والمسموح بكره | <img src="screenshots/02-expenses.png" width="220"><br>**المصروفات** — كل مصروف بفئته، مقسّم بالأيام | <img src="screenshots/03-budget.png" width="220"><br>**الميزانية** — سقف لكل بند، مع توزيع تلقائي |
-| <img src="screenshots/04-reports.png" width="220"><br>**التقارير** — متوسط اليوم، مقارنة بالأسبوع اللي فات، ورسم يوم بيوم | <img src="screenshots/05-privacy.png" width="220"><br>**الخصوصية والأمان** — إيه اللي بيتخزن، وفين، وليه | <img src="screenshots/06-settings.png" width="220"><br>**الإعدادات** — المرتب، المدخرات، الوضع الليلي، القفل |
+| <img src="screenshots/01-home.png" width="220"><br>**الرئيسية**: فاضل من مرتب الشهر، مصروف النهاردة، والمسموح بكره | <img src="screenshots/02-expenses.png" width="220"><br>**المصروفات**: كل مصروف بفئته، مقسّم بالأيام | <img src="screenshots/03-budget.png" width="220"><br>**الميزانية**: سقف لكل بند، مع توزيع تلقائي |
+| <img src="screenshots/04-reports.png" width="220"><br>**التقارير**: متوسط اليوم، مقارنة بالأسبوع اللي فات، ورسم يوم بيوم | <img src="screenshots/05-privacy.png" width="220"><br>**الخصوصية والأمان**: إيه اللي بيتخزن، وفين، وليه | <img src="screenshots/06-settings.png" width="220"><br>**الإعدادات**: المرتب، المدخرات، الوضع الليلي، القفل |
 
 ## المميزات
 
@@ -49,7 +49,7 @@
 - كل البيانات على الجهاز: مفيش سيرفر ولا حساب ولا إعلانات ولا تتبع.
 - قفل بالبصمة أو برمز.
 - نسخة احتياطية واسترجاع، وتقرير Excel.
-- شغال أوفلاين بالكامل — التطبيق مش بيستخدم الإنترنت خالص.
+- شغال أوفلاين بالكامل، والتطبيق مش بيستخدم الإنترنت خالص.
 - وضع ليلي، وأرقام عربية (٠١٢٣) اختياري.
 
 ## التحميل والتشغيل
@@ -62,7 +62,7 @@
 
 **نسخة الويب**
 
-[افتح floosy-web.html](https://github.com/ahmedessam-eg/floosy/blob/main/build/floosy-web.html) — نزّل الملف وافتحه في المتصفح.
+[افتح floosy-web.html](https://github.com/ahmedessam-eg/floosy/blob/main/build/floosy-web.html): نزّل الملف وافتحه في المتصفح.
 
 ملف واحد تقدر تفتحه في أي متصفح من غير تثبيت.
 
@@ -93,8 +93,8 @@ Everything is stored on your phone. There is no server, no sign-up, and no track
 
 | | | |
 |---|---|---|
-| <img src="screenshots/01-home.png" width="220"><br>**Home** — salary left, spent today, tomorrow's allowance | <img src="screenshots/02-expenses.png" width="220"><br>**Expenses** — every expense by category, grouped by day | <img src="screenshots/03-budget.png" width="220"><br>**Budget** — a cap per category, with auto distribution |
-| <img src="screenshots/04-reports.png" width="220"><br>**Reports** — daily average, week-over-week, day-by-day chart | <img src="screenshots/05-privacy.png" width="220"><br>**Privacy** — what is stored, where, and why | <img src="screenshots/06-settings.png" width="220"><br>**Settings** — salary, savings, dark mode, app lock |
+| <img src="screenshots/01-home.png" width="220"><br>**Home**: salary left, spent today, tomorrow's allowance | <img src="screenshots/02-expenses.png" width="220"><br>**Expenses**: every expense by category, grouped by day | <img src="screenshots/03-budget.png" width="220"><br>**Budget**: a cap per category, with auto distribution |
+| <img src="screenshots/04-reports.png" width="220"><br>**Reports**: daily average, week-over-week, day-by-day chart | <img src="screenshots/05-privacy.png" width="220"><br>**Privacy**: what is stored, where, and why | <img src="screenshots/06-settings.png" width="220"><br>**Settings**: salary, savings, dark mode, app lock |
 
 ## Features
 
@@ -133,7 +133,7 @@ Download the file, open it on Android, and allow "install from unknown sources" 
 
 **Web build**
 
-[floosy-web.html](https://github.com/ahmedessam-eg/floosy/blob/main/build/floosy-web.html) — download the file and open it in a browser.
+[floosy-web.html](https://github.com/ahmedessam-eg/floosy/blob/main/build/floosy-web.html): download the file and open it in a browser.
 
 A single file you can open in any browser, with nothing to install.
 
