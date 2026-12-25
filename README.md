@@ -56,17 +56,13 @@
 
 **أندرويد (APK)**
 
-```
-build/floosy-v1.2.0.apk
-```
+[نزّل floosy-v1.2.0.apk](https://github.com/ahmedessam-eg/floosy/raw/main/build/floosy-v1.2.0.apk)
 
 نزّل الملف من الريبو، وافتحه على الأندرويد، ووافق على "تثبيت من مصدر غير معروف" لو الجهاز سأل. النسخة الحالية 1.2.0.
 
 **نسخة الويب**
 
-```
-build/floosy-web.html
-```
+[افتح floosy-web.html](https://github.com/ahmedessam-eg/floosy/blob/main/build/floosy-web.html) — نزّل الملف وافتحه في المتصفح.
 
 ملف واحد تقدر تفتحه في أي متصفح من غير تثبيت.
 
@@ -131,17 +127,13 @@ Everything is stored on your phone. There is no server, no sign-up, and no track
 
 **Android (APK)**
 
-```
-build/floosy-v1.2.0.apk
-```
+[Download floosy-v1.2.0.apk](https://github.com/ahmedessam-eg/floosy/raw/main/build/floosy-v1.2.0.apk)
 
 Download the file, open it on Android, and allow "install from unknown sources" if the phone asks. Current version: 1.2.0.
 
 **Web build**
 
-```
-build/floosy-web.html
-```
+[floosy-web.html](https://github.com/ahmedessam-eg/floosy/blob/main/build/floosy-web.html) — download the file and open it in a browser.
 
 A single file you can open in any browser, with nothing to install.
 
