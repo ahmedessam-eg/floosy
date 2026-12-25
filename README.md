@@ -8,7 +8,7 @@
 
 </div>
 
-![شاشة الرئيسية / Home](screenshots/01-home.png)
+<img src="screenshots/01-home.png" width="320" alt="شاشة الرئيسية">
 
 <div dir="rtl">
 
@@ -85,7 +85,7 @@ A personal expenses app for Android. Arabic-first, fully offline, no account, no
 
 I'm an accountant, not a developer. I built it because I needed to know where my salary went before the month ran out.
 
-![Home screen](screenshots/01-home.png)
+<img src="screenshots/01-home.png" width="320" alt="Home screen">
 
 ## What it does
 
